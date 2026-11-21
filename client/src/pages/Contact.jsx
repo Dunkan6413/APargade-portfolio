@@ -101,8 +101,11 @@ export default function Contact() {
               Le formulaire de contact n'est pas accessible pour le moment.
               Merci d'envoyer un mail à l'adresse suivante pour toute demande de contact :
             </p>
-            <p className="contact-info-mail">
+            <p className="contact-info-mail" onClick={() => {navigator.clipboard.writeText(`pargadeangelina@gmail.com`)}}>
               pargadeangelina@gmail{/* no bots pls thx */}.com
+            </p>
+            <p className="contact-info-intel">
+              (Cliquez sur le lien pour copier le mail)
             </p>
           </div>
         )}

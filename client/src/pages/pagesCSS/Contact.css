@@ -148,7 +148,6 @@
   font-family: "Inter", sans-serif;
   font-size: 0.9rem;
   line-height: 1.5;
-  opacity: 0.85;
 }
 
 .contact-info-mail {
@@ -164,6 +163,16 @@
   font-weight: 600;
   line-height: 1.5;
   opacity: 1;
+  cursor: pointer;
+}
+
+.contact-info-intel {
+  margin: 0;
+  color: #f5a742;
+  font-family: "Inter", sans-serif;
+  font-size: 0.65rem;
+  line-height: 1.5;
+  margin-top: 5px;
 }
 
 /* Écran trop étroit : l'encadré repasse sous le formulaire */
