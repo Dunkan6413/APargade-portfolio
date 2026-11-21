@@ -2,6 +2,7 @@ import React, { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import "./pagesCSS/Portfolio.css";
 import AnimatedLayout from "../components/AnimatedLayout";
+import separation from "../assets/Rectangle 82.svg";
 
 const BACK_URL = import.meta.env.VITE_BACK_URL;
 
@@ -79,8 +80,8 @@ export default function Portfolio() {
               <h1 className="portfolio-notice-title">
                 Mise à jour en cours...
                 <br />
-                Les nouveaux Portfolios sont en construction, voici ceux là
-                pour patienter
+                Les nouveaux Portfolios sont en construction, voici ceux là pour
+                patienter
               </h1>
               <p className="portfolio-notice-text">
                 Le portfolio sur le Graphisme se trouve sur un compte dont je
@@ -90,6 +91,14 @@ export default function Portfolio() {
               </p>
               {error && <p className="portfolio-error">{error}</p>}
             </div>
+
+            <section className="portfolio-separator">
+              <img
+                src={separation}
+                alt="Separation Line"
+                className="home-separate"
+              />
+            </section>
 
             <p className="portfolio-tagline">Portfolio</p>
           </div>
