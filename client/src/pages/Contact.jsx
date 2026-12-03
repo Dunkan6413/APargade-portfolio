@@ -2,7 +2,6 @@ import React, { useState } from "react";
 import "./pagesCSS/Contact.css";
 import AnimatedLayout from "../components/AnimatedLayout";
 
-// Passe à false quand le formulaire sera de nouveau disponible
 const FORM_DISABLED = true;
 
 export default function Contact() {
@@ -49,6 +48,29 @@ export default function Contact() {
     <AnimatedLayout>
       <div className="contact-hero">
         <p className="contact-title">Contact</p>
+        {FORM_DISABLED && (
+          <div className="contact-info" role="status">
+            <p className="contact-info-title">
+              Formulaire momentanément indisponible
+            </p>
+            <p className="contact-info-text">
+              Le formulaire de contact n'est pas accessible pour le moment.
+              Merci d'envoyer un mail à l'adresse suivante pour toute demande de
+              contact :
+            </p>
+            <p
+              className="contact-info-mail"
+              onClick={() => {
+                navigator.clipboard.writeText(`pargadeangelina@gmail.com`);
+              }}
+            >
+              pargadeangelina@gmail{/* no bots pls thx */}.com
+            </p>
+            <p className="contact-info-intel">
+              (Cliquez sur le lien pour copier le mail)
+            </p>
+          </div>
+        )}
 
         <main className="contact-main">
           <form onSubmit={handleSubmit} className="contact-form">
@@ -91,24 +113,6 @@ export default function Contact() {
             {success && <p className="contact-success">{success}</p>}
           </form>
         </main>
-
-        {FORM_DISABLED && (
-          <div className="contact-info" role="status">
-            <p className="contact-info-title">
-              Formulaire momentanément indisponible
-            </p>
-            <p className="contact-info-text">
-              Le formulaire de contact n'est pas accessible pour le moment.
-              Merci d'envoyer un mail à l'adresse suivante pour toute demande de contact :
-            </p>
-            <p className="contact-info-mail" onClick={() => {navigator.clipboard.writeText(`pargadeangelina@gmail.com`)}}>
-              pargadeangelina@gmail{/* no bots pls thx */}.com
-            </p>
-            <p className="contact-info-intel">
-              (Cliquez sur le lien pour copier le mail)
-            </p>
-          </div>
-        )}
       </div>
     </AnimatedLayout>
   );
