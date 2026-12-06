@@ -506,7 +506,7 @@
     --u: calc(100cqh / 300);
     border-width: calc(24 * var(--u)) calc(8 * var(--u));
     border-radius: calc(110 * var(--u)) / 50%;
-    opacity: 0.55;
+    opacity: 0.3;
   }
 
   .home-about-band::before {
@@ -568,7 +568,7 @@
     --u: calc(100cqh / 300);
     border-width: calc(24 * var(--u)) calc(8 * var(--u));
     border-radius: calc(110 * var(--u)) / 50%;
-    opacity: 0.55;
+    opacity: 0.3;
   }
 
   .home-presta-band-mirror::before {
