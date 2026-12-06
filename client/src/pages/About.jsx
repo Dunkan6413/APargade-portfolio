@@ -17,11 +17,9 @@ function Frame({ src, alt = "", className = "" }) {
   );
 }
 
-// Collage du 1er et 2e ruban
 const storyImage = mosaic;
 const approachImage = mosaic;
 
-// Illustrations de "Mon univers"
 const universeImage = animation;
 const graphismImage = phoenix;
 
@@ -69,43 +67,44 @@ export default function About() {
           dessins.
         </p>
 
-        {/* Ruban 1 : histoire */}
-        <section className="about-story">
-          <span className="about-ribbon" aria-hidden="true" />
-          <div className="about-story-inner">
-            <Frame src={storyImage} className="about-bg" />
+        <div className="about-story-row">
+          <section className="about-story">
+            <span className="about-ribbon" aria-hidden="true" />
+            <div className="about-story-inner">
+              <Frame src={storyImage} className="about-bg" />
 
-            <div className="about-story-text">
-              <p>
-                J'ai toujours eu des facilités en ce qui concerne l'illustration
-                et la créativité.
-              </p>
-              <p>
-                Ma première ambition était de devenir dessinatrice, puis cette
-                envie a muté vers l'envie de réaliser mes propres dessins
-                animés.
-              </p>
-              <p>
-                Aujourd'hui, j'ai toujours l'espoir de pouvoir un jour présenter
-                ma propre série animée...
-              </p>
+              <div className="about-story-text">
+                <p>
+                  J'ai toujours eu des facilités en ce qui concerne
+                  l'illustration et la créativité.
+                </p>
+                <p>
+                  Ma première ambition était de devenir dessinatrice, puis cette
+                  envie a muté vers l'envie de réaliser mes propres dessins
+                  animés.
+                </p>
+                <p>
+                  Aujourd'hui, j'ai toujours l'espoir de pouvoir un jour
+                  présenter ma propre série animée...
+                </p>
+              </div>
             </div>
-          </div>
-        </section>
+          </section>
 
-        <section className="about-diplomas">
-          <h2 className="about-title">Diplômes</h2>
+          <section className="about-diplomas">
+            <h2 className="about-title">Diplômes</h2>
 
-          <ul className="about-diplomas-list">
-            {diplomas.map(({ years, title, school }) => (
-              <li key={years}>
-                <span className="about-diploma-years">{years}</span>
-                <strong>{title}</strong>
-                <span>{school}</span>
-              </li>
-            ))}
-          </ul>
-        </section>
+            <ul className="about-diplomas-list">
+              {diplomas.map(({ years, title, school }) => (
+                <li key={years}>
+                  <span className="about-diploma-years">{years}</span>
+                  <strong>{title}</strong>
+                  <span>{school}</span>
+                </li>
+              ))}
+            </ul>
+          </section>
+        </div>
 
         <div className="about-approach-row">
           <section className="about-approach">
