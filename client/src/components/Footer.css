@@ -11,8 +11,8 @@
 .footer-separate {
   width: auto;
   height: 7em;
-  max-width: 100%;
   margin-bottom: 20px;
+  margin-top: 20%;
 }
 
 .footer-inner {
