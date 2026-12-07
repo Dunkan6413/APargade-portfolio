@@ -326,6 +326,7 @@
 
 .about-approach .about-bg {
   border-radius: 0 999px 999px 0;
+  opacity: 0.5;
 }
 
 .about-approach-text {
@@ -402,9 +403,9 @@
   }
 
   .about-catchphrase {
-    margin-top: 0;
+    margin-top: -20px;
     max-width: 14em;
-    font-size: 3.8vw;
+    font-size: 1.5em;
     text-wrap: balance;
   }
 
@@ -434,8 +435,8 @@
 
   .about-pseudo {
     margin: 7vw 0 0;
-    padding: 0 12vw;
-    font-size: 0.75rem;
+    padding: 0 6vw;
+    font-size: 1.25rem;
   }
 
   .about-title {
@@ -477,7 +478,7 @@
     margin: 0 14vw 0 0;
     padding: 0.8em 1em;
     border-radius: 1.5em;
-    border-left: 8px solid;
+    border-left: 3px solid;
   }
 
   .about-story-text p {
@@ -581,8 +582,8 @@
 
   .about-figure .about-frame {
     grid-row: 1;
-    width: 100%;
-    border-radius: 12px;
+    width: 140%;
+    margin-left: -40px;
   }
 
   .about-feature-text {
@@ -592,7 +593,7 @@
   .about-feature .about-button {
     grid-row: 2;
     grid-column: 1 / -1;
-    justify-self: center;
+    justify-self: start;
   }
 
   .about-feature:not(.is-reversed) .about-frame {
