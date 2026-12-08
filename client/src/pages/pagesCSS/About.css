@@ -193,7 +193,7 @@
   font-size: clamp(0.62rem, 1.05vw, 0.9rem);
   margin-left: 1.25vw;
   line-height: 1.6;
-  color: #F29A41;
+  color: #f29a41;
 }
 
 .about-story-text {
@@ -321,7 +321,7 @@
   font-family: "Inter", sans-serif;
   font-size: 1vw;
   line-height: 1.6;
-  color: #F7C63F;
+  color: #f7c63f;
 }
 
 .about-approach .about-bg {
@@ -363,7 +363,7 @@
   font-family: "Inter", sans-serif;
   font-size: 1rem;
   line-height: 1.6;
-  color: #F7C63F;
+  color: #f7c63f;
 }
 
 .about-feature.is-reversed {
@@ -615,5 +615,70 @@
   .about-feature.is-reversed .about-button {
     grid-column: 1;
     justify-self: start;
+  }
+
+  .about-feature:not(.is-reversed) {
+    display: flow-root;
+    position: relative;
+    padding-bottom: 4rem;
+  }
+  
+  .about-feature:not(.is-reversed)::before {
+    content: "";
+    float: left;
+    width: 0;
+    height: 7.5rem;
+  }
+  
+  .about-feature:not(.is-reversed) .about-frame {
+    float: left;
+    clear: left;
+    width: 60%;
+    margin: 0 12px 8px -40px;
+  }
+  
+  .about-feature:not(.is-reversed) .about-button {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+  }
+
+  .about-feature:not(.is-reversed) .about-feature-text {
+    text-align: end;
+  }
+  
+  .about-feature.is-reversed {
+    display: flow-root;
+    position: relative;
+    padding-bottom: 4rem;
+  }
+  
+  .about-feature.is-reversed .about-feature-text::before {
+    content: "";
+    float: right;
+    width: 52%;
+    height: 15rem;
+    shape-outside: inset(3rem 0 0 0);
+  }
+  
+  .about-feature.is-reversed .about-frame {
+    position: absolute;
+    top: 3rem;
+    right: 0;
+    width: 50%;
+    margin: 0;
+  }
+  
+  .about-feature.is-reversed .about-button {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+  }
+  
+  .about-universe .about-feature .about-button {
+    left: -12vw;
+    right: -6vw;
+    width: fit-content;
+    margin: 0 auto;
   }
 }
